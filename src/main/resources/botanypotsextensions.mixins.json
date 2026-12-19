@@ -4,6 +4,7 @@
   "package": "ru.bytewizard.botanypotsextensions.mixin",
   "compatibilityLevel": "JAVA_21",
   "mixins": [
+    "PotMixin"
   ],
   "client": [
   ],
